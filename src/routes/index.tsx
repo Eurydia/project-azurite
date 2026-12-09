@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({ component: HomeRoute, ssr: true });
 function HomeRoute() {
   return (
     <Container
-      maxWidth="md"
+      maxWidth="lg"
       sx={(theme) => ({
         paddingY: {
           xs: theme.spacing(10),
@@ -55,18 +55,6 @@ function HomeRoute() {
           <BlogList items={AWARD_ENTRIES} variant="bento" />
         </PageSection>
         <PageSection
-          id="certificates"
-          title="Certificates"
-          anchorText="#"
-          count={CERTIFICATE_ENTRIES.length}
-        >
-          <BlogList
-            variant="stacked"
-            initialVisibleItems={3}
-            items={CERTIFICATE_ENTRIES}
-          />
-        </PageSection>
-        <PageSection
           id="education"
           title="Education"
           anchorText="#"
@@ -78,6 +66,19 @@ function HomeRoute() {
             items={EDUCATION_ENTRIES}
           />
         </PageSection>
+        <PageSection
+          id="certificates"
+          title="Certificates"
+          anchorText="#"
+          count={CERTIFICATE_ENTRIES.length}
+        >
+          <BlogList
+            variant="bento"
+            initialVisibleItems={3}
+            items={CERTIFICATE_ENTRIES}
+          />
+        </PageSection>
+
         <AppFooter />
       </Stack>
     </Container>

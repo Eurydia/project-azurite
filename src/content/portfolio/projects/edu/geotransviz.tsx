@@ -1,3 +1,4 @@
+import SchoolIcon from "@mui/icons-material/School";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import type { FC } from "react";
@@ -45,12 +46,13 @@ import { ExternalLinkAnchor } from "#/components/ui/external-link-anchor";
 export const Project$Edu$GeoTransViz: FC = () => {
   return (
     <BlogCard
+      icon={<SchoolIcon />}
       labelPrimary="Department of Mathematics, Ayutthaya Witthayalai School"
       labelSecondary="June 2025–July 2026"
     >
       <Stack spacing={2.5}>
         <Typography variant="h4" sx={{ fontWeight: 700 }}>
-          Geometric Transformation Visualizer
+          Geometric Transformation Lab
         </Typography>
         <Typography
           variant="subtitle2"
@@ -60,13 +62,30 @@ export const Project$Edu$GeoTransViz: FC = () => {
           Commissionwork
         </Typography>
         <Typography color="textSecondary">
-          Educational visualizer for geometric transformation on a coodinate
-          plane powered by Desmos graphing engine. Supports translation,
-          rotation, and reflection.{" "}
-          <ExternalLinkAnchor href="https://geotransviz.eurydia.work">
-            See the work
-          </ExternalLinkAnchor>
+          This project has been commissioned by Ayutthaya Witthayalai School.
+          The requirements were simple, so I have had a lot of opportunity to
+          refine and playaround with the execution. The topic this project is
+          for mainly concerns with the 2D geometric transformation, so it was
+          very important to me to pick the right graphing library as the
+          backbone for this project (I chose Desmos).
         </Typography>
+        <Typography color="textSecondary">
+          The project includes a lab for translation, rotation around a point,
+          and reflection. Each lab has their own configuration settings so
+          students can play around and test their curiosity.
+        </Typography>
+      </Stack>
+      <Stack
+        sx={{ alignItems: "flex-start", justifyContent: "flex-start" }}
+        spacing={1.5}
+        direction={"row"}
+      >
+        <ExternalLinkAnchor href="https://geotransviz.eurydia.work">
+          See the work
+        </ExternalLinkAnchor>
+        <ExternalLinkAnchor href="https://github.com/Eurydia/project-geometric-transformation-explorer">
+          See the code
+        </ExternalLinkAnchor>
       </Stack>
     </BlogCard>
   );

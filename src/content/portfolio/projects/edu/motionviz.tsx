@@ -34,7 +34,6 @@ export const Project$Edu$MotionViz: FC = () => {
           sx={{ alignItems: "flex-start", justifyContent: "flex-start" }}
           spacing={1.5}
           direction={"row"}
-          useFlexGap
         >
           <ExternalLinkAnchor href="https://motionviz.eurydia.work">
             See the work

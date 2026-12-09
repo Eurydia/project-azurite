@@ -15,7 +15,7 @@ export const Project$Edu$StatViz: FC = () => {
     >
       <Stack spacing={2.5}>
         <Typography variant="h4" sx={{ fontWeight: 700 }}>
-          Descriptive Statistics Explorer
+          Statistics Explorer
         </Typography>
         <Typography
           variant="subtitle2"

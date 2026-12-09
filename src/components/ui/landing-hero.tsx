@@ -38,10 +38,10 @@ export const LandingHero: FC = () => {
           <TypewriterText phrases={PHRASES} />
         </Typography>
       </Stack>
-      <Typography variant="subtitle1" color="textSecondary">
+      {/* <Typography variant="subtitle1" color="textSecondary">
         I work across web systems, educational tools, research software, and the
         practical details around deploying and maintaining them.
-      </Typography>
+      </Typography> */}
     </Stack>
   );
 };

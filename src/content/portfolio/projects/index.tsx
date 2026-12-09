@@ -1,7 +1,6 @@
 import { Project$Edu$GeoTransViz } from "./edu/geotransviz";
 import { Project$Edu$MotionViz } from "./edu/motionviz";
 import { Project$Edu$StatViz } from "./edu/statviz";
-import { Project$Edu$SuplDemaViz } from "./edu/supldemaviz";
 import { Project$Gem$Albite } from "./gem/albite";
 import { Project$Gem$Amber } from "./gem/amber";
 import { Project$Gem$Ametrine } from "./gem/ametrine";
@@ -23,10 +22,10 @@ export const BUILT_PROJECT_ENTRIES = [
   () => <Project$Gem$Ametrine />,
   () => <Project$Gem$Onyx />,
   () => <Project$Gem$Albite />,
-  () => <Project$Gem$Amber />,
+  // () => <Project$Gem$Amber />,
   () => <Project$Gem$Aventurine />,
   () => <Project$Edu$StatViz />,
-  () => <Project$Edu$SuplDemaViz />,
+  // () => <Project$Edu$SuplDemaViz   />,
   // () => <Project$Ruby />,
   // () => <Project$Agate />,
   // () => <Project$DspCalculator />,

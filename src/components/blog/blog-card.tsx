@@ -1,3 +1,4 @@
+import Box from "@mui/material/Box";
 import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
@@ -30,10 +31,10 @@ export const BlogCard: FC<
           direction="row"
           sx={{
             alignItems: "flex-start",
-            justifyContent: "flex-end",
+            justifyContent: "space-between",
           }}
         >
-          {props.icon}
+          <Box>{props.icon}</Box>
           <Stack spacing={0.5}>
             <Typography
               variant="caption"
