@@ -48,7 +48,7 @@ export const Project$Edu$GeoTransViz: FC = () => {
     <BlogCard
       icon={<SchoolIcon />}
       labelPrimary="Department of Mathematics, Ayutthaya Witthayalai School"
-      labelSecondary="June 2025–July 2026"
+      labelSecondary={"June 2025\u{2013}July 2026"}
     >
       <Stack spacing={2.5}>
         <Typography variant="h4" sx={{ fontWeight: 700 }}>

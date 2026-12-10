@@ -44,7 +44,7 @@ function HomeRoute() {
           anchorText="#"
           count={EXPERIENCE_ENTRIES.length}
         >
-          <BlogList items={EXPERIENCE_ENTRIES} variant="stacked" />
+          <BlogList items={EXPERIENCE_ENTRIES} variant="bento" />
         </PageSection>
         <PageSection
           id="awards"

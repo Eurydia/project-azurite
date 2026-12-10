@@ -1,4 +1,4 @@
-import PushPinIcon from "@mui/icons-material/PushPin";
+import BiotechIcon from "@mui/icons-material/Biotech";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import type { FC } from "react";
@@ -8,7 +8,7 @@ import { ExternalLinkAnchor } from "#/components/ui/external-link-anchor";
 export const Project$Gem$Aventurine: FC = () => {
   return (
     <BlogCard
-      icon={<PushPinIcon />}
+      icon={<BiotechIcon />}
       labelSecondary={"November 2023\u{2013}July 2026"}
       labelPrimary="Eötvös Loránd University"
     >
